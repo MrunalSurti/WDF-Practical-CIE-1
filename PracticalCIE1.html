@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Club Showcase Page</title>
+</head>
+
+<body>
+    
+    <style>
+        
+        body 
+        {
+            margin:0;
+            font-family:Arial;
+            background-color: #f4f6f8;
+        }
+
+        header 
+        {
+            background-color: #1e3a5f;
+            color: white;
+            padding:20px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav 
+        {
+            display:flex;
+            gap:35px;
+        }
+
+        nav a 
+        {
+            color: white;
+            text-decoration:none;
+            font-size:17px;
+            padding:10px;
+        }
+
+        nav a:hover 
+        {
+            background-color: white;
+            color: #1e3a5f;
+            border-radius:10px;
+        }
+
+
+        .club 
+        {
+            padding:30px;
+            text-align:center;
+        }
+
+        .club-container 
+        {
+            display:flex;
+            justify-content:center;
+            gap:35px;
+        }
+
+        .club-card 
+        {
+            background-color: rgb(187, 216, 244);
+            width:300px;
+            padding:40px;
+            margin:10px;
+            border:3px solid #2c2727;
+            border-radius:12px;
+            border-style:dotted;
+        }
+
+        .club-card img 
+        {
+            width:180px;
+            height:180px;
+            border-radius:8px;
+        }
+
+        .club-card:hover 
+        {
+            transform:translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .club-card button 
+        {
+            background-color: #04377a;
+            color: white;
+            border:none;
+            padding: 10px 20px;
+            border-radius:5px;
+        }
+
+        .club-card button:hover 
+        {
+            background-color: #356fba;
+        }
+
+        .gallery-main 
+        {
+            padding:10px;
+            text-align:center;
+        }
+
+        .gallery 
+        {
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:35px;
+        }
+
+        .gallery img 
+        {
+            width:300px;
+            height:230px;
+            padding:5px;
+            border:3px solid #1e3a5f;
+            border-radius:10px;
+        }
+
+        .gallery img:hover 
+        {
+            transform:translateY(-5px);
+        }
+
+        footer 
+        {
+            background-color: #1e3a5f;
+            color: white;
+            text-align:center;
+            padding:5px;
+            margin-top:30px;
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <header>
+        <h1>CHARUSAT</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Clubs</a>
+            <a href="#">Gallery</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="club">
+        <h2>Student Clubs</h2>
+
+        <div class="club-container">
+
+            <div class="club-card">
+
+                <img src="technical.jpg" alt="Technical Club">
+                <h3>Technical Club</h3>
+                <p>This is Technical Club . All the technical details will be here .</p>
+                <button>View Details</button>
+
+            </div>
+
+            <div class="club-card">
+
+                <img src="coding.jpg" alt="Coding Club">
+                <h3>Coding Club</h3>
+                <p>This is Coding Club . All the coding related information will be here .</p>
+                <button>View Details</button>
+
+            </div>
+
+
+            <div class="club-card">
+
+                <img src="robotics.jpg" alt="Robotics Club">
+                <h3>Robotics Club</h3>
+                <p>This is Robotics Club . You will learn about Robotics here .</p>
+                <button>View Details</button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="gallery-main">
+
+        <h2>Club Gallery</h2>
+
+        <div class="gallery">
+            <img src="activity1.jpg" alt="Club Activity 1">
+            <img src="activity2.jpg" alt="Club Activity 2">
+            <img src="activity3.jpg" alt="Club Activity 3">
+            <img src="activity4.jpg" alt="Club Activity 4">
+        </div>
+
+    </section>
+
+    <footer>
+        <p><strong> CHARUSAT, Anand </strong><br>College Club Activities - 2026</p>
+    </footer>
+
+</body>
+</html>
